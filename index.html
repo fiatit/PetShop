@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop - Todo para tu mascota</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <i class="fas fa-paw"></i> PetShop
+            </a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li><a href="#inicio" class="nav__link active">Inicio</a></li>
+                    <li><a href="#productos" class="nav__link">Productos</a></li>
+                    <li><a href="#ofertas" class="nav__link">Ofertas</a></li>
+                    <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+                    <li><a href="#contacto" class="nav__link">Contacto</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            <div class="nav__actions">
+                <button class="nav__cart" id="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart__count" id="cart-count">0</span>
+                </button>
+                <button class="nav__toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+        <div class="hero__container container">
+            <div class="hero__content">
+                <h1 class="hero__title">Todo lo que tu <span class="highlight">mascota</span> necesita</h1>
+                <p class="hero__description">Encuentra las mejores marcas de comida, accesorios y cuidados para tu mejor amigo. Envío gratis en compras mayores a $50.000.</p>
+                <div class="hero__buttons">
+                    <a href="#productos" class="btn btn--primary">
+                        <i class="fas fa-shopping-bag"></i> Ver Productos
+                    </a>
+                    <a href="#ofertas" class="btn btn--outline">
+                        <i class="fas fa-tag"></i> Ofertas del Día
+                    </a>
+                </div>
+                <div class="hero__stats">
+                    <div class="stat">
+                        <span class="stat__number">500+</span>
+                        <span class="stat__label">Productos</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number">10K+</span>
+                        <span class="stat__label">Clientes Felices</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number">4.9</span>
+                        <span class="stat__label"><i class="fas fa-star"></i> Rating</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__image">
+                <div class="hero__image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600" alt="Perrito feliz" class="hero__img">
+                    <div class="hero__badge">
+                        <i class="fas fa-fire"></i> Popular
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categorías -->
+    <section class="categories">
+        <div class="container">
+            <div class="categories__grid">
+                <a href="#productos" class="category-card" data-category="perro">
+                    <div class="category-card__icon"><i class="fas fa-dog"></i></div>
+                    <h3 class="category-card__title">Perros</h3>
+                    <p class="category-card__count">250+ productos</p>
+                </a>
+                <a href="#productos" class="category-card" data-category="gato">
+                    <div class="category-card__icon"><i class="fas fa-cat"></i></div>
+                    <h3 class="category-card__title">Gatos</h3>
+                    <p class="category-card__count">180+ productos</p>
+                </a>
+                <a href="#productos" class="category-card" data-category="ave">
+                    <div class="category-card__icon"><i class="fas fa-dove"></i></div>
+                    <h3 class="category-card__title">Aves</h3>
+                    <p class="category-card__count">50+ productos</p>
+                </a>
+                <a href="#productos" class="category-card" data-category="pez">
+                    <div class="category-card__icon"><i class="fas fa-fish"></i></div>
+                    <h3 class="category-card__title">Peces</h3>
+                    <p class="category-card__count">80+ productos</p>
+                </a>
+                <a href="#productos" class="category-card" data-category="accesorios">
+                    <div class="category-card__icon"><i class="fas fa-ribbon"></i></div>
+                    <h3 class="category-card__title">Accesorios</h3>
+                    <p class="category-card__count">120+ productos</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos Destacados -->
+    <section class="products" id="productos">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">Productos Destacados</h2>
+                <p class="section__subtitle">Los favoritos de nuestros clientes</p>
+            </div>
+
+            <!-- Filtros -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="todos">Todos</button>
+                <button class="filter-btn" data-filter="comida">Comida</button>
+                <button class="filter-btn" data-filter="juguetes">Juguetes</button>
+                <button class="filter-btn" data-filter="cuidado">Cuidado</button>
+                <button class="filter-btn" data-filter="accesorios">Accesorios</button>
+            </div>
+
+            <div class="products__grid" id="products-grid">
+                <!-- Productos se insertan con JS -->
+            </div>
+
+            <div class="products__more">
+                <button class="btn btn--primary" id="load-more">
+                    Ver más productos <i class="fas fa-arrow-down"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ofertas Banner -->
+    <section class="promo" id="ofertas">
+        <div class="container">
+            <div class="promo__card">
+                <div class="promo__content">
+                    <span class="promo__badge"><i class="fas fa-bolt"></i> Oferta Especial</span>
+                    <h2 class="promo__title">Hasta 40% de descuento</h2>
+                    <p class="promo__description">En toda la línea de comidas premium para perros y gatos. ¡No te lo pierdas!</p>
+                    <div class="promo__timer" id="promo-timer">
+                        <div class="timer__item">
+                            <span class="timer__number" id="days">02</span>
+                            <span class="timer__label">Días</span>
+                        </div>
+                        <div class="timer__item">
+                            <span class="timer__number" id="hours">14</span>
+                            <span class="timer__label">Horas</span>
+                        </div>
+                        <div class="timer__item">
+                            <span class="timer__number" id="minutes">36</span>
+                            <span class="timer__label">Min</span>
+                        </div>
+                        <div class="timer__item">
+                            <span class="timer__number" id="seconds">52</span>
+                            <span class="timer__label">Seg</span>
+                        </div>
+                    </div>
+                    <a href="#productos" class="btn btn--white">
+                        <i class="fas fa-shopping-cart"></i> Comprar Ahora
+                    </a>
+                </div>
+                <div class="promo__image">
+                    <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=500" alt="Mascota con descuento">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Más Vendidos -->
+    <section class="bestsellers">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">Los Más Vendidos</h2>
+                <p class="section__subtitle">Productos que nuestros clientes aman</p>
+            </div>
+            <div class="bestsellers__grid" id="bestsellers-grid">
+                <!-- Se inserta con JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section class="benefits">
+        <div class="container">
+            <div class="benefits__grid">
+                <div class="benefit-card">
+                    <div class="benefit-card__icon"><i class="fas fa-truck"></i></div>
+                    <h3 class="benefit-card__title">Envío Gratis</h3>
+                    <p class="benefit-card__text">En compras mayores a $50.000. Entrega en 24-48 horas.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-card__icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3 class="benefit-card__title">Pago Seguro</h3>
+                    <p class="benefit-card__text">Todas las formas de pago con encriptación SSL.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-card__icon"><i class="fas fa-rotate-left"></i></div>
+                    <h3 class="benefit-card__title">Garantía 100%</h3>
+                    <p class="benefit-card__text">Si no estás satisfecho, te devolvemos tu dinero.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-card__icon"><i class="fas fa-headset"></i></div>
+                    <h3 class="benefit-card__title">Soporte 24/7</h3>
+                    <p class="benefit-card__text">Atención al cliente todos los días a cualquier hora.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">Lo Que Dicen Nuestros Clientes</h2>
+                <p class="section__subtitle">Miles de mascotas felices</p>
+            </div>
+            <div class="testimonials__grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-card__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-card__text">"Mi perro Max ama la comida de esta tienda. Desde que la cambio, su pelo está brillante y tiene mucha más energía."</p>
+                    <div class="testimonial-card__author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="María" class="testimonial-card__avatar">
+                        <div>
+                            <h4 class="testimonial-card__name">María López</h4>
+                            <span class="testimonial-card__pet"><i class="fas fa-dog"></i> Dueña de Max</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-card__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-card__text">"Excelente servicio y rapidez en el envío. Los juguetes que compré para mi gata Lola son de muy buena calidad."</p>
+                    <div class="testimonial-card__author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Carlos" class="testimonial-card__avatar">
+                        <div>
+                            <h4 class="testimonial-card__name">Carlos Ramírez</h4>
+                            <span class="testimonial-card__pet"><i class="fas fa-cat"></i> Dueño de Lola</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-card__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i>
+                    </div>
+                    <p class="testimonial-card__text">"Llevo 2 años comprando aquí y nunca me han fallado. Precios competitivos y productos originales. ¡100% recomendado!"</p>
+                    <div class="testimonial-card__author">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Ana" class="testimonial-card__avatar">
+                        <div>
+                            <h4 class="testimonial-card__name">Ana Martínez</h4>
+                            <span class="testimonial-card__pet"><i class="fas fa-dog"></i> Dueña de Rocky y Luna</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter__card">
+                <div class="newsletter__content">
+                    <h2 class="newsletter__title"><i class="fas fa-envelope"></i> Suscríbete y Obtén 15% OFF</h2>
+                    <p class="newsletter__text">Recibe ofertas exclusivas, consejos para tu mascota y descuentos especiales directo en tu correo.</p>
+                    <form class="newsletter__form" id="newsletter-form">
+                        <input type="email" class="newsletter__input" placeholder="Tu correo electrónico" required>
+                        <button type="submit" class="btn btn--primary">Suscribirme</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section class="about" id="nosotros">
+        <div class="container">
+            <div class="about__grid">
+                <div class="about__image">
+                    <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=600" alt="Nuestro equipo">
+                    <div class="about__experience">
+                        <span class="about__experience-number">10+</span>
+                        <span class="about__experience-text">Años de experiencia</span>
+                    </div>
+                </div>
+                <div class="about__content">
+                    <h2 class="section__title">Sobre PetShop</h2>
+                    <p class="about__text">Somos una tienda de mascotas con más de 10 años de experiencia cuidando a los mejores amigos del hombre. Nuestra misión es brindar productos de la más alta calidad a precios accesibles.</p>
+                    <div class="about__features">
+                        <div class="about__feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Productos 100% originales y certificados</span>
+                        </div>
+                        <div class="about__feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Asesoría personalizada por veterinarios</span>
+                        </div>
+                        <div class="about__feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Las mejores marcas nacionales e internacionales</span>
+                        </div>
+                        <div class="about__feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Programa de fidelidad con descuentos increíbles</span>
+                        </div>
+                    </div>
+                    <a href="#contacto" class="btn btn--primary">Contáctanos</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">Contáctanos</h2>
+                <p class="section__subtitle">¿Tienes dudas? Estamos para ayudarte</p>
+            </div>
+            <div class="contact__grid">
+                <div class="contact__info">
+                    <div class="contact__item">
+                        <div class="contact__icon"><i class="fas fa-location-dot"></i></div>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Calle Principal #123, Ciudad</p>
+                        </div>
+                    </div>
+                    <div class="contact__item">
+                        <div class="contact__icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+52 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact__item">
+                        <div class="contact__icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@petshop.com</p>
+                        </div>
+                    </div>
+                    <div class="contact__item">
+                        <div class="contact__icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h4>Horario</h4>
+                            <p>Lun - Sáb: 9:00 AM - 8:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="contact__social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <form class="contact__form" id="contact-form">
+                    <div class="form__group">
+                        <input type="text" class="form__input" placeholder="Nombre completo" required>
+                    </div>
+                    <div class="form__group">
+                        <input type="email" class="form__input" placeholder="Correo electrónico" required>
+                    </div>
+                    <div class="form__group">
+                        <input type="text" class="form__input" placeholder="Asunto">
+                    </div>
+                    <div class="form__group">
+                        <textarea class="form__textarea" rows="5" placeholder="Tu mensaje..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full">
+                        <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo"><i class="fas fa-paw"></i> PetShop</a>
+                    <p class="footer__description">Tu tienda de confianza para todo lo que tu mascota necesita. Calidad, confianza y amor por los animales.</p>
+                    <div class="footer__social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer__links">
+                    <h4 class="footer__title">Productos</h4>
+                    <ul>
+                        <li><a href="#">Comida para Perros</a></li>
+                        <li><a href="#">Comida para Gatos</a></li>
+                        <li><a href="#">Juguetes</a></li>
+                        <li><a href="#">Accesorios</a></li>
+                        <li><a href="#">Higiene y Cuidado</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4 class="footer__title">Empresa</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nosotros</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Trabaja con Nosotros</a></li>
+                        <li><a href="#">Términos y Condiciones</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4 class="footer__title">Ayuda</h4>
+                    <ul>
+                        <li><a href="#">Centro de Ayuda</a></li>
+                        <li><a href="#">Envíos</a></li>
+                        <li><a href="#">Devoluciones</a></li>
+                        <li><a href="#">Preguntas Frecuentes</a></li>
+                        <li><a href="#">Métodos de Pago</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 PetShop. Todos los derechos reservados. Hecho con <i class="fas fa-heart" style="color: #ff6b6b;"></i> para las mascotas.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Carrito Sidebar -->
+    <div class="cart__sidebar" id="cart-sidebar">
+        <div class="cart__header">
+            <h3><i class="fas fa-shopping-cart"></i> Tu Carrito</h3>
+            <button class="cart__close" id="cart-close"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart__items" id="cart-items">
+            <p class="cart__empty"><i class="fas fa-shopping-bag"></i><br>Tu carrito está vacío</p>
+        </div>
+        <div class="cart__footer" id="cart-footer" style="display:none;">
+            <div class="cart__total">
+                <span>Total:</span>
+                <span id="cart-total">$0</span>
+            </div>
+            <button class="btn btn--primary btn--full">
+                <i class="fas fa-credit-card"></i> Comprar Ahora
+            </button>
+        </div>
+    </div>
+    <div class="cart__overlay" id="cart-overlay"></div>
+
+    <!-- Toast Notificación -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toast-text">Producto agregado al carrito</span>
+    </div>
+
+    <!-- Botón Volver Arriba -->
+    <a href="#inicio" class="back-to-top" id="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
